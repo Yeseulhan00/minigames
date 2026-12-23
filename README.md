@@ -13,6 +13,7 @@
 | [거인 사냥꾼](games/giant-hunter.html) | 5단계 보스전. 머리를 맞히면 크리티컬 + 기절 |
 | [백룸즈](games/backrooms.html) | 손전등 하나로 어두운 미로에서 출구 찾기 |
 | [복셀 크래프트](games/voxel-craft.html) | 블록을 부수고 쌓는 3D 샌드박스 |
+| [사이버 캡 시티 3D](games/cyber-cab-city.html) | 로보택시로 손님을 태우는 3D 도시 운전. 마을 3곳과 고속도로, 유람선 |
 | [좀비 서바이버](games/zombie-survivor.html) | 드래그로 이동, 가장 가까운 좀비에게 자동 사격 |
 | [사마귀 헌터](games/mantis-hunter.html) | 100스테이지 곤충 사냥. 10스테이지마다 보스 |
 | [잠입 감시 기록](games/building-escape.html) | CCTV 화면 속에서 증거 5점을 모아 탈출. 박물관·학교·아파트 3구역 |
@@ -46,10 +47,10 @@ build.mjs       esbuild 번들 스크립트
 ```
 
 대부분의 게임은 의존성 없는 단일 HTML 파일이라 브라우저로 열기만 하면 됩니다.
-예외는 두 가지입니다.
+예외는 다음과 같습니다.
 
 - **카피바라 온천 팡팡 / 마피아 게임** — React로 작성돼 있어서 `assets/`의 번들 파일을 씁니다. `src/`를 고쳤다면 `npm run build`로 다시 묶어주세요.
-- **복셀 크래프트** — three.js를 cdnjs에서 불러오므로 인터넷 연결이 필요합니다.
+- **복셀 크래프트 / 사이버 캡 시티 3D** — three.js를 cdnjs에서 불러오므로 인터넷 연결이 필요합니다.
 
 ## 로컬에서 보기
 
